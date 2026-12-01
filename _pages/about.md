@@ -34,6 +34,7 @@ redirect_from:
 
 
 # 🔥 News
+- \[**Publications**\]: Dec. 1, 2026, one paper was accepted by AAAI 2027! Congrats to Shun, and coauthors! 🎉
 - \[**Publications**\]: Nov. 14, 2026, one paper was awarded Outstanding Paper Award during ACM Multimedia 2026! Congrats to Chuhan! 🎉 
 - \[**Publications**\]: Oct. 5, 2026, one paper was accepted by IEEE Transactions on Multimedia (TMM)! Congrats to Junning! 🎉 
 - \[**Publications**\]: Sep. 25, 2026, one paper was accepted by NeurIPS 2026! Congrats to Shuying! 🎉
@@ -73,6 +74,9 @@ redirect_from:
 
 # 📝 Selected Publications [[Full List]](https://scholar.google.com/citations?user=uxe3-6EAAAAJ&hl=zh-CN)
 (# denotes the corresponding author)
+# 2027
+- [1] Shun Yang, Wenyuan Wu, Peng Hu, Dezhong Peng, Zhenwen Ren, **Yuan Sun#**, PhasorNet: Escaping the Coordinate Trap for Physics-Informed Neural Networks in Extrapolation, **AAAI 2027 (CCF-A类)**.
+
 # 2026
 - [15] Junning Zhang, Ming Zhang#, **Yuan Sun#**, Xiaohua Xie, Teng Cheng, Jianhuang Lai, Confidence-Guided Depth–Semantic Alignment for Cross-Domain Monocular 3D Object Detection, **IEEE Transactions on Multimedia (TMM) (CCF-A类)**.
 - [14] Shuying Li, Chao Su, Yongxiang Li, Peng Hu, Dezhong Peng, **Yuan Sun#**, LAMP: Language-Modulated Geometric Preservation for Multi-Modal Object Re-Identification, **NeurIPS 2026 (CCF-A类)**.
