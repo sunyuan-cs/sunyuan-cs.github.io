@@ -35,18 +35,16 @@ redirect_from:
 
 # 🔥 News
 - \[**Publications**\]: Dec. 1, 2026, one paper was accepted by AAAI 2027! Congrats to Shun, and coauthors! 🎉
-- \[**Publications**\]: Nov. 14, 2026, one paper was awarded Outstanding Paper Award during ACM Multimedia 2026! Congrats to Chuhan! 🎉 
-- \[**Publications**\]: Oct. 5, 2026, one paper was accepted by IEEE Transactions on Multimedia (TMM)! Congrats to Junning! 🎉 
 - \[**Publications**\]: Sep. 25, 2026, one paper was accepted by NeurIPS 2026! Congrats to Shuying! 🎉
-- \[**Publications**\]: Aug. 18, 2026, one paper was accepted by Pattern Recognition! Congrats to Kaiming! 🎉
-- \[**Publications**\]: Jul. 10, 2026, three papers were accepted by ACM MM 2026! Congrats to Chuhan! 🎉
 - \[**Publications**\]: Jun. 26, 2026, one paper was accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)! Congrats to Honglin! 🎉
 - \[**Publications**\]: May. 18, 2026, one paper was accepted by IEEE Transactions on Image Processing (TIP)! Congrats to Ruitao! 🎉
 - \[**Publications**\]: May. 16, 2026, one paper was accepted by KDD 2026! Congrats to Ruixuan and Wenyuan!  🎉
 - \[**Publications**\]: May. 1, 2026, three papers were accepted by ICML 2026! Congrats to Chao, Xincheng, and Xingfeng! One paper was accepted as Spotlight (accept rate=2.2%)!  🎉
 - \[**Publications**\]: Apr. 28, 2026, honor to serve as Associate Editor for Pattern Recognition (中科院一区).
 - \[**Publications**\]: Feb. 27, 2026, one papers was accepted by IEEE Transactions on Image Processing (TIP)! Congrats to Jiali, Ruitao, and coauthors! 🎉
-- \[**Publications**\]: Feb. 21, 2026, three papers were accepted by IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR 2026)! Congrats to Shilin, Qiya and Xingfeng! 🎉 One paper was accepted as Highlight 🎉
+
+
+<!-- - \[**Publications**\]: Feb. 21, 2026, three papers were accepted by IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR 2026)! Congrats to Shilin, Qiya and Xingfeng! 🎉 One paper was accepted as Highlight 🎉
 - \[**Publications**\]: Nov. 8, 2025, six papers were accepted by AAAI 2026! Congrats to Chao, Yizhi, Ruitao, and coauthors! 🎉
 - \[**Publications**\]: Sep. 18, 2025, three papers were accepted by NeruIPS 2025! Congrats to Yanglin, Chao, and coauthors! One paper was accepted as Oral (accept rate=0.36%)!  🎉
 - \[**Publications**\]: July. 6, 2025, three papers were accepted by ACM MM 2025! Congrats to Yuhang, Junyu, Ao, and coauthors! 🎉
@@ -69,11 +67,14 @@ redirect_from:
 - \[**Services**\]: Jul. 28, 2023, I have been invited to be a PC member for AAAI 2024. 🎉
 - \[**Publications**\]: Apr. 26, 2023, one paper was accepted by IEEE Transactions on Multimedia (TMM)! 🎉
 - \[**Publications**\]: Feb. 14, 2023, one paper was accepted by IEEE Transactions on Image Processing (TIP)! 🎉
-- \[**Publications**\]: Jun. 30, 2022, two papers were accepted by ACM Multimedia (ACM MM 2022)!  🎉
+- \[**Publications**\]: Jun. 30, 2022, two papers were accepted by ACM Multimedia (ACM MM 2022)!  🎉 -->
 
 
 # 📝 Selected Publications [[Full List]](https://scholar.google.com/citations?user=uxe3-6EAAAAJ&hl=zh-CN)
 (# denotes the corresponding author)
+
+
+
 # 2027
 - [1] Shun Yang, Wenyuan Wu, Peng Hu, Dezhong Peng, Zhenwen Ren, **Yuan Sun#**, PhasorNet: Escaping the Coordinate Trap for Physics-Informed Neural Networks in Extrapolation, **AAAI 2027 (CCF-A类)**.
 
