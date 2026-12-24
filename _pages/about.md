@@ -73,9 +73,15 @@ redirect_from:
 # 📝 Selected Publications [[Full List]](https://scholar.google.com/citations?user=uxe3-6EAAAAJ&hl=zh-CN)
 (# denotes the corresponding author)
 
+- [1] Shun Yang, Wenyuan Wu, Peng Hu, Dezhong Peng, Zhenwen Ren, **Yuan Sun#**, PhasorNet: Escaping the Coordinate Trap for Physics-Informed Neural Networks in Extrapolation, **AAAI (CCF-A类)**.
+- [2] Honglin Yuan, **Yuan Sun#**, Xingfeng Li, Xi Wu, Xiaojian You, Zhenwen Ren#, Adaptive Hardness-Driven Dictionary Distillation for Incomplete Streaming View Clustering，**IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) (CCF-A类)**.
+- [3] Ruixuan Meng, Wenyuan Wu, Zhenwen Ren, Dezhong Peng, **Yuan Sun#**, Xiaogang Deng, Divide and Conquer: Region Self-paced Physics-Informed Neural Networks, **KDD (CCF-A类)**. 
+- [4] Shuying Li, Chao Su, Yongxiang Li, Peng Hu, Dezhong Peng, **Yuan Sun#**, LAMP: Language-Modulated Geometric Preservation for Multi-Modal Object Re-Identification, **NeurIPS (CCF-A类)**.
+- [5] Siyuan Duan, Wenyuan Wu, Peng Hu, Zhenwen Ren, Dezhong Peng, **Yuan Sun#**, [CoPINN: Cognitive Physics-informed Neural Network](https://openreview.net/pdf?id=4vAa0A98xI), **ICML (CCF-A类), Spotlight**. [Code](https://github.com/siyuancncd/CoPINN?tab=readme-ov-file)
 
 
-# 2027
+
+<!-- # 2027
 - [1] Shun Yang, Wenyuan Wu, Peng Hu, Dezhong Peng, Zhenwen Ren, **Yuan Sun#**, PhasorNet: Escaping the Coordinate Trap for Physics-Informed Neural Networks in Extrapolation, **AAAI 2027 (CCF-A类)**.
 
 # 2026
@@ -123,7 +129,7 @@ redirect_from:
 - [1] **Yuan Sun**, Xu Wang, Dezhong Peng, Zhenwen Ren, Xiaobo Shen, [Hierarchical Hashing Learning for Image Set Classification](https://ieeexplore.ieee.org/document/10061433), **IEEE Transactions on Image Processing (TIP) (CCF-A类)**.
 
 # 2022
-- [1] **Yuan Sun**, Dezhong, Haixiao Huang, Zhenwen Ren, [Feature and Semantic Views Consensus Hashing for Image Set Classification](https://dl.acm.org/doi/abs/10.1145/3503161.3547876), **ACM MM 2022 (CCF-A类)**.
+- [1] **Yuan Sun**, Dezhong, Haixiao Huang, Zhenwen Ren, [Feature and Semantic Views Consensus Hashing for Image Set Classification](https://dl.acm.org/doi/abs/10.1145/3503161.3547876), **ACM MM 2022 (CCF-A类)**. -->
 
 
 
@@ -151,7 +157,7 @@ redirect_from:
   - Reviewer: IEEE TPAMI/TIP/TIFS/TMM/TKDE/TNNLS/TCYB/TCVST/TBD/TCSS/PR...
 
 
-     
+     <!-- 
 - Conferences:
   - AC/SPC:
     - AAAI 2027
@@ -165,4 +171,4 @@ redirect_from:
     - ICML 2024, NeurIPS 2024, CVPR 2024, ECCV 2024, AAAI 2024, IJCAI 2024, ACM MM 2024, PRCV 2024, EMNLP 2024.
     - ACM MM 2023, PRCV 2023.
   - Workshop Chair:
-    - CVDL 2024.
+    - CVDL 2024. -->
