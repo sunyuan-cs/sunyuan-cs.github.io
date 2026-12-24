@@ -157,8 +157,8 @@ redirect_from:
   - Reviewer: IEEE TPAMI/TIP/TIFS/TMM/TKDE/TNNLS/TCYB/TCVST/TBD/TCSS/PR...
 
 
-     <!-- 
-- Conferences:
+    
+<!-- - Conferences:
   - AC/SPC:
     - AAAI 2027
     - NeurIPS 2026.
@@ -171,4 +171,4 @@ redirect_from:
     - ICML 2024, NeurIPS 2024, CVPR 2024, ECCV 2024, AAAI 2024, IJCAI 2024, ACM MM 2024, PRCV 2024, EMNLP 2024.
     - ACM MM 2023, PRCV 2023.
   - Workshop Chair:
-    - CVDL 2024. -->
+    - CVDL 2024.  -->
