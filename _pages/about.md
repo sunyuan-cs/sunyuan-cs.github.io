@@ -35,13 +35,9 @@ redirect_from:
 
 # 🔥 News
 - \[**Publications**\]: Dec. 1, 2026, one paper was accepted by AAAI 2027! Congrats to Shun, and coauthors! 🎉
-- \[**Publications**\]: Sep. 25, 2026, one paper was accepted by NeurIPS 2026! Congrats to Shuying! 🎉
 - \[**Publications**\]: Jun. 26, 2026, one paper was accepted by IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)! Congrats to Honglin! 🎉
-- \[**Publications**\]: May. 18, 2026, one paper was accepted by IEEE Transactions on Image Processing (TIP)! Congrats to Ruitao! 🎉
 - \[**Publications**\]: May. 16, 2026, one paper was accepted by KDD 2026! Congrats to Ruixuan and Wenyuan!  🎉
-- \[**Publications**\]: May. 1, 2026, three papers were accepted by ICML 2026! Congrats to Chao, Xincheng, and Xingfeng! One paper was accepted as Spotlight (accept rate=2.2%)!  🎉
 - \[**Publications**\]: Apr. 28, 2026, honor to serve as Associate Editor for Pattern Recognition (中科院一区).
-- \[**Publications**\]: Feb. 27, 2026, one papers was accepted by IEEE Transactions on Image Processing (TIP)! Congrats to Jiali, Ruitao, and coauthors! 🎉
 
 
 <!-- - \[**Publications**\]: Feb. 21, 2026, three papers were accepted by IEEE / CVF Computer Vision and Pattern Recognition Conference (CVPR 2026)! Congrats to Shilin, Qiya and Xingfeng! 🎉 One paper was accepted as Highlight 🎉
